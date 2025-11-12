@@ -1,16 +1,54 @@
-# React + Vite
+# Todo App - React + Axios + JSONPlaceholder API
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+> This is my very first simple project to study and apply React. It is A **modern, responsive Todo List application** built with **React**, featuring **real-time CRUD operations** using **Axios** and **JSONPlaceholder** as a mock backend.
 
-Currently, two official plugins are available:
+![Demo Screenshot](https://imgur.com/a/UzAK5ss)
+_Live Demo: [https://todo-app-v1-one.vercel.app/]_
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+---
 
-## React Compiler
+## Features
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+-   **Add** new tasks with instant UI update (optimistic rendering)
+-   **Toggle** task completion with checkbox
+-   **Delete** tasks with confirmation
+-   **Auto-fetch** initial todos from API on load
+-   **Loading states** & error handling
+-   **Responsive design** (mobile-first)
+-   **Deployed** on Vercel with CI/CD
 
-## Expanding the ESLint configuration
+---
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Tech Stack
+
+| Technology          | Purpose                     |
+| ------------------- | --------------------------- |
+| **React**           | UI & state management       |
+| **Axios**           | HTTP client for API calls   |
+| **UUID**            | Generate unique IDs locally |
+| **Vercel**          | Hosting & CI/CD             |
+| **JSONPlaceholder** | Mock REST API               |
+| **CSS Flexbox**     | Layout & styling            |
+
+---
+
+## Getting Started
+
+### Prerequisites
+
+-   Node.js (>= 14)
+-   npm or yarn
+
+### Installation
+
+```bash
+# Clone the repo
+git clone https://github.com/Phu-trieu24/TodoAppV1.git
+cd TodoAppV1
+
+# Install dependencies
+npm install
+
+# Start dev server
+npm start
+```
